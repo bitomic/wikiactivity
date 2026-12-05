@@ -309,6 +309,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@discordjs/collection@npm:^2.1.1":
+  version: 2.1.1
+  resolution: "@discordjs/collection@npm:2.1.1"
+  checksum: 8c4cd75061b378a35dfa50c4403828b8e6d5d32934047d1d26e5a4fcc2c1b8135ebf74a6dd9ec61afcb4ec030d596b85da5463dc28cad084635cd184eb69c453
+  languageName: node
+  linkType: hard
+
 "@eslint-community/eslint-utils@npm:^4.2.0":
   version: 4.2.0
   resolution: "@eslint-community/eslint-utils@npm:4.2.0"
@@ -547,6 +554,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sapphire/pieces@npm:^5.0.2":
+  version: 5.0.2
+  resolution: "@sapphire/pieces@npm:5.0.2"
+  dependencies:
+    "@discordjs/collection": ^2.1.1
+    "@sapphire/utilities": ^4.0.0
+  checksum: 6e4f9bd81fd98913e361c180dd3ae366eef7af3ea9b541e8493ee6b86a2e55f6f349714db01795a71d8d0014da7e8fcd3da5bafddeef2ee5a625f73466f24094
+  languageName: node
+  linkType: hard
+
 "@sapphire/ratelimits@npm:^2.3.0, @sapphire/ratelimits@npm:^2.4.4":
   version: 2.4.4
   resolution: "@sapphire/ratelimits@npm:2.4.4"
@@ -602,6 +619,13 @@ __metadata:
   version: 3.6.2
   resolution: "@sapphire/utilities@npm:3.6.2"
   checksum: 71210753b446f3f2835dd9d28fb10767f4c6f005b465eea179082d9f2c071acb7dcd2aebdf7c4974b26aad3ab2374a1dd168a66371b06bd65f248bbca4a90cda
+  languageName: node
+  linkType: hard
+
+"@sapphire/utilities@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@sapphire/utilities@npm:4.0.0"
+  checksum: c31edfc4139f879ab1ce5c8819d798c854c6fdcc66e99c4aab5c821bbf073b11d0c22071de0491aac09b3ae04855cd1bff48cc810d5bddec5f02d2c2516127bb
   languageName: node
   linkType: hard
 
@@ -3872,7 +3896,7 @@ __metadata:
     "@commitlint/config-conventional": ^21.3.0
     "@sapphire/decorators": ^5.0.0
     "@sapphire/framework": 3.0.0-next.fd7be0b.0
-    "@sapphire/pieces": ^3.3.4
+    "@sapphire/pieces": ^5.0.2
     "@types/node": ^26.6.11
     "@typescript-eslint/eslint-plugin": ^7.18.0
     "@typescript-eslint/parser": ^7.18.0
