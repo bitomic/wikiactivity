@@ -469,12 +469,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/decorators@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@sapphire/decorators@npm:5.0.0"
-  dependencies:
-    tslib: ^2.4.0
-  checksum: 18f33669e287df45e7805862c16a6e9c1813c7836985270c0c5867db6e9f724879a228fd19d82fd567f4108d671b9fa862d02ef0010e7f21bfcbc87af05d9ff4
+"@sapphire/decorators@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "@sapphire/decorators@npm:7.0.0"
+  peerDependencies:
+    "@sapphire/framework": "*"
+    discord.js: "*"
+    lodash: "*"
+  checksum: aa704714ef2bef9db5fd56122c46bb4a68bba747a335114879201c3f991533822256cce45e4f7d729355b2246efa327ba6a8a0d6a1a70267a0e2dc59ba1127f7
   languageName: node
   linkType: hard
 
@@ -3870,7 +3872,7 @@ __metadata:
     "@bitomic/wikiactivity-api": 1.2.0
     "@commitlint/cli": ^21.3.0
     "@commitlint/config-conventional": ^21.3.0
-    "@sapphire/decorators": ^5.0.0
+    "@sapphire/decorators": ^7.0.0
     "@sapphire/framework": 3.0.0-next.fd7be0b.0
     "@sapphire/pieces": ^3.3.4
     "@types/node": ^26.6.11
