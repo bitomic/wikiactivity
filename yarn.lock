@@ -2362,9 +2362,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:^17.6.3":
-  version: 17.6.3
-  resolution: "lint-staged@npm:17.6.3"
+"lint-staged@npm:^17.7.0":
+  version: 17.7.0
+  resolution: "lint-staged@npm:17.7.0"
   dependencies:
     picomatch: ^4.0.7
     string-argv: ^0.4.0
@@ -2375,7 +2375,7 @@ __metadata:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: 3de9b4827bc7f542883fc89d0d448bad1229cfecb76ec146ac0cff098853f0f0ba5c816024bc23639de52091cf4b8e8f39493b2806a755d89f5f358f83a1f885
+  checksum: aeb82d725cfa639aa1474c8cd1baef9623f10a48b4daebff64597ed3b6570fca0633dc28f681fc3a808514f832b9c165c448467d03ad910f5293986ba94b5e64
   languageName: node
   linkType: hard
 
@@ -3881,7 +3881,7 @@ __metadata:
     eslint: ^8.57.1
     husky: ^9.1.7
     ico-to-png: ^0.2.2
-    lint-staged: ^17.6.3
+    lint-staged: ^17.7.0
     mw.js: ^2.4.1
     mysql2: ^2.3.3
     pino: ^8.21.0
